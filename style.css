@@ -1,0 +1,197 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif; /* Cleaner, modern font stack */
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff0f6; /* Soft pastel pink background */
+    color: #4a3b4e;            /* Deep plum text color for better readability */
+    line-height: 1.6;
+}
+
+/* --- Navigation Bar --- */
+nav {
+    background-color: #5c3d75; /* Elegant rich purple */
+    padding: 18px 10px;        /* Slightly taller for breathing room */
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(92, 61, 117, 0.2);
+    text-align: center;
+}
+
+nav a {
+    color: #fff2f7;            /* Soft off-white pink */
+    text-decoration: none;
+    margin: 0 15px;            /* Spaced links out evenly */
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ff85c0;            /* Bright aesthetic pink on hover */
+}
+
+/* --- Sections Style --- */
+section {
+    padding: 50px 20px;        /* Added extra height padding between sections */
+    max-width: 950px;          /* Perfect modern container width */
+    margin: 0 auto;            /* Centers content perfectly on large screens */
+}
+
+h2 {
+    color: #5c3d75;            /* Matching rich purple for headings */
+    margin-bottom: 25px;       /* Pushes down the content nicely */
+    border-bottom: 3px solid #ff85c0; /* Aesthetic pink accent line under headers */
+    padding-bottom: 8px;
+    display: inline-block;
+}
+
+/* --- Cards Container --- */
+.card {
+    background: white;
+    padding: 30px;             /* Added deep space inside cards */
+    border-radius: 16px;       /* Smooth, friendly rounded corners */
+    box-shadow: 0 6px 20px rgba(255, 105, 180, 0.08); /* Soft aesthetic shadow */
+    border: 1px solid #ffe3ec;  /* Frames your text sections crisply */
+    margin-bottom: 20px;       /* Adds uniform vertical spacing */
+}
+
+/* --- Home Banner Section --- */
+#home {
+    background: linear-gradient(135deg, #7c5295, #ff85c0); /* Purple to Pink magic gradient */
+    color: white;
+    text-align: center;
+    padding: 90px 20px;        /* Generous height to make the opening screen feel grand */
+    border-radius: 0 0 24px 24px;
+}
+
+#home h1 {
+    font-size: 2.8rem;
+    margin-bottom: 12px;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+#home p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;            /* Centers the paragraph text properly */
+    opacity: 0.95;
+}
+
+/* --- Personal Info & Education Elements --- */
+.info-item {
+    margin: 12px 0;            /* Extra breathing room between personal rows */
+    font-size: 1.05rem;
+}
+
+.edu-item {
+    margin-bottom: 20px;
+    padding-left: 15px;        /* Increased spacing from the accent line */
+    border-left: 4px solid #ff85c0; /* Thick pink indicator line */
+}
+
+/* --- Skills & Talent Tags --- */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.skill-tag {
+    background: #7c5295;       /* Muted Purple tags */
+    color: white;
+    padding: 8px 18px;         /* Perfect label sizing */
+    border-radius: 20px;
+    text-align: center;
+    font-weight: 500;
+    box-shadow: 0 2px 5px rgba(124, 82, 149, 0.2);
+    transition: all 0.2s ease;
+}
+
+.skill-tag:hover {
+    transform: translateY(-3px); /* Cute little lift effect when hovered */
+    background: #ff69b4;       /* Turns pink on hover */
+    box-shadow: 0 4px 8px rgba(255, 105, 180, 0.3);
+}
+
+/* --- Gallery Section --- */
+/* Main Grid Container */
+.gallery-container {
+  display: grid;
+  /* Creates a beautiful grid that resizes nicely on all screens */
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); 
+  gap: 12px;                  /* Keeps the gaps between cards neat and compact */
+  padding: 10px;
+  justify-content: center;
+}
+
+/* Individual Picture Card Box */
+.gallery-item {
+  width: 100%;
+  height: 200px;              /* MODIFIED: Made the overall card length/height smaller */
+  border: 4px solid #ff69b4;  /* Your beautiful solid pink border */
+  border-radius: 12px;        /* Smooth corners */
+  overflow: hidden;           /* Cuts off any image overflow outside the border */
+  box-sizing: border-box;
+  box-shadow: 0 4px 10px rgba(255, 105, 180, 0.15);
+  background: #fff;
+  transition: transform 0.3s ease;
+}
+
+/* Aesthetic hover pop */
+.gallery-item:hover {
+  transform: scale(1.04);
+}
+
+/* Core Image Constraints */
+.gallery-item img {
+  width: 100%;
+  height: 100%;               /* Forces the image to stretch and fill the full height */
+  object-fit: cover;          /* CRUCIAL: Fully covers the card space so white gaps disappear entirely! */
+  display: block;
+  margin: 0;
+}
+
+
+
+
+/* --- Footer --- */
+footer {
+    background: #412a53;       /* Extra deep purple footer */
+    color: #fff2f7;
+    text-align: center;
+    padding: 25px;             /* Extra padding width height */
+    margin-top: 50px;
+    font-size: 0.95rem;
+}
+
+/* --- Mobile Responsive Rules --- */
+@media (max-width: 600px) {
+    nav {
+        padding: 12px 5px;
+    }
+    nav a {
+        display: inline-block;
+        margin: 6px 10px;      /* Better button gaps for touch inputs on mobile */
+        font-size: 0.9rem;
+    }
+    #home {
+        padding: 60px 15px;    /* Brings the banner down compactly on mobile screens */
+    }
+    #home h1 {
+        font-size: 2rem;
+    }
+    section {
+        padding: 30px 15px;    /* Optimizes side space for thin phone margins */
+    }
+    .card {
+        padding: 20px;         /* Gives text boxes proper size inside smart displays */
+    }
+}
